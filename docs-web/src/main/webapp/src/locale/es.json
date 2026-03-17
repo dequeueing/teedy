@@ -14,7 +14,9 @@
     "password_lost_sent_title": "Correo de reestablecimiento de contraseña enviado",
     "password_lost_sent_message": "Se ha enviado un correo a <strong>{{ username }}</strong> para reestablecer su contraseña",
     "password_lost_error_title": "Error al reestablecer la contraseña",
-    "password_lost_error_message": "Imposible enviar correo de reestablecimiento de contraseña, por favor, contacte a su administrador para hacerlo manualmente"
+    "password_lost_error_message": "Imposible enviar correo de reestablecimiento de contraseña, por favor, contacte a su administrador para hacerlo manualmente",
+    "guest_login_disabled_title": "El acceso de invitado no está disponible",
+    "guest_login_disabled_message": "El acceso de invitado no ha sido habilitado por el administrador."
   },
   "passwordlost": {
     "title": "Contraseña olvidada",

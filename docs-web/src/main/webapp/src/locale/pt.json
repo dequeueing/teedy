@@ -14,7 +14,9 @@
     "password_lost_sent_title": "Email de recuperação de palavra-passe enviado",
     "password_lost_sent_message": "Foi enviado um email para <strong>{{ username }}</strong> para redefinir a sua palavra-passe",
     "password_lost_error_title": "Erro na recuperação de palavra-passe",
-    "password_lost_error_message": "Não foi possível enviar um email de recuperação de palavra-passe. Por favor contacte o seu administrador para uma redefinição manual"
+    "password_lost_error_message": "Não foi possível enviar um email de recuperação de palavra-passe. Por favor contacte o seu administrador para uma redefinição manual",
+    "guest_login_disabled_title": "Login de convidado não disponível",
+    "guest_login_disabled_message": "O login de convidado não foi ativado pelo administrador."
   },
   "passwordlost": {
     "title": "Perdeu a palavra-passe",
@@ -197,65 +199,65 @@
       "message": "Dê um nome à partilha se quiser partilhar o mesmo documento várias vezes.",
       "submit": "Partilha"
     }
- },
- "file": {
-  "view": { 
-    "previous": "Anterior",
-    "next": "Seguinte",
-    "not_found": "Ficheiro não encontrado"
   },
-  "edit": {
-    "title": "Editar ficheiro",
-    "name": "Nome do ficheiro"
+  "file": {
+    "view": {
+      "previous": "Anterior",
+      "next": "Seguinte",
+      "not_found": "Ficheiro não encontrado"
+    },
+    "edit": {
+      "title": "Editar ficheiro",
+      "name": "Nome do ficheiro"
+    },
+    "versions": {
+      "title": "Histórico de versões",
+      "filename": "Nome do ficheiro",
+      "mimetype": "Tipo",
+      "create_date": "Data de criação",
+      "version": "Versão"
+    }
   },
-  "versions": {
-    "title": "Histórico de versões",
-    "filename": "Nome do ficheiro",
-    "mimetype": "Tipo",
-    "create_date": "Data de criação",
-    "version": "Versão"
-  }
-},
-"tag": {
-  "new_tag": "Nova etiqueta",
-  "search": "Pesquisar",
-  "default": {
-    "title": "Etiquetas",
-    "message_1": "<strong>Etiquetas</strong> são rótulos associados a documentos.",
-    "message_2": "Um documento pode ser etiquetado com várias etiquetas e uma etiqueta pode ser aplicada a vários documentos.",
-    "message_3": "Usando o botão <span class=\"fas fa-pencil-alt\"></span>, pode editar as permissões de uma etiqueta.",
-    "message_4": "Se uma etiqueta puder ser lida por outro utilizador ou grupo, os documentos associados também poderão ser lidos por essas pessoas.",
-    "message_5": "Por exemplo, etiquete os documentos da sua empresa com a etiqueta <span class=\"label label-info\">MinhaEmpresa</span> e adicione a permissão <strong>Pode ler</strong> a um grupo <span class=\"btn btn-default\">funcionários</span>."
+  "tag": {
+    "new_tag": "Nova etiqueta",
+    "search": "Pesquisar",
+    "default": {
+      "title": "Etiquetas",
+      "message_1": "<strong>Etiquetas</strong> são rótulos associados a documentos.",
+      "message_2": "Um documento pode ser etiquetado com várias etiquetas e uma etiqueta pode ser aplicada a vários documentos.",
+      "message_3": "Usando o botão <span class=\"fas fa-pencil-alt\"></span>, pode editar as permissões de uma etiqueta.",
+      "message_4": "Se uma etiqueta puder ser lida por outro utilizador ou grupo, os documentos associados também poderão ser lidos por essas pessoas.",
+      "message_5": "Por exemplo, etiquete os documentos da sua empresa com a etiqueta <span class=\"label label-info\">MinhaEmpresa</span> e adicione a permissão <strong>Pode ler</strong> a um grupo <span class=\"btn btn-default\">funcionários</span>."
+    },
+    "edit": {
+      "delete_tag_title": "Eliminar etiqueta",
+      "delete_tag_message": "Tem a certeza de que deseja eliminar esta etiqueta?",
+      "name": "Nome",
+      "color": "Cor",
+      "parent": "Pai",
+      "info": "As permissões nesta etiqueta serão também aplicadas aos documentos etiquetados com <span class=\"label label-info\" ng-style=\"{ 'background': color }\">{{ name }}</span>",
+      "circular_reference_title": "Referência circular",
+      "circular_reference_message": "A hierarquia das etiquetas pai faz um loop, por favor escolha outra etiqueta pai."
+    }
   },
-  "edit": {
-    "delete_tag_title": "Eliminar etiqueta",
-    "delete_tag_message": "Tem a certeza de que deseja eliminar esta etiqueta?",
-    "name": "Nome",
-    "color": "Cor",
-    "parent": "Pai",
-    "info": "As permissões nesta etiqueta serão também aplicadas aos documentos etiquetados com <span class=\"label label-info\" ng-style=\"{ 'background': color }\">{{ name }}</span>",
-    "circular_reference_title": "Referência circular",
-    "circular_reference_message": "A hierarquia das etiquetas pai faz um loop, por favor escolha outra etiqueta pai."
-  }
-},
-"group": {
-  "profile": {
-    "members": "Membros",
-    "no_members": "Sem membros",
-    "related_links": "Links relacionados",
-    "edit_group": "Editar grupo {{ name }}"
-  }
-},
-"user": {
-  "profile": {
-    "groups": "Grupos",
-    "quota_used": "Quota utilizada",
-    "percent_used": "{{ percent | number: 0 }}% utilizada",
-    "related_links": "Links relacionados",
-    "document_created": "Documentos criados por {{ username }}",
-    "edit_user": "Editar utilizador {{ username }}"
-  }
-},
+  "group": {
+    "profile": {
+      "members": "Membros",
+      "no_members": "Sem membros",
+      "related_links": "Links relacionados",
+      "edit_group": "Editar grupo {{ name }}"
+    }
+  },
+  "user": {
+    "profile": {
+      "groups": "Grupos",
+      "quota_used": "Quota utilizada",
+      "percent_used": "{{ percent | number: 0 }}% utilizada",
+      "related_links": "Links relacionados",
+      "document_created": "Documentos criados por {{ username }}",
+      "edit_user": "Editar utilizador {{ username }}"
+    }
+  },
   "usergroup": {
     "search_groups": "Pesquisar em grupos",
     "search_users": "Pesquisar em utilizadores",
@@ -323,9 +325,8 @@
         "disable_totp_btn": "Desativar autenticação de dois fatores para este utilizador",
         "disable_totp_title": "Desativar autenticação de dois fatores",
         "disable_totp_message": "Tem a certeza de que deseja desativar a autenticação de dois fatores para este utilizador?"
-},
-"workflow": {
-      }
+      },
+      "workflow": {}
     },
     "workflow": {
       "title": "Configuração de fluxo de trabalho",

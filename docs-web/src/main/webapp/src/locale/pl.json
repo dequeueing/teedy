@@ -14,7 +14,9 @@
     "password_lost_sent_title": "E-mail z instrukcją zmiany hasła został wysłany",
     "password_lost_sent_message": "Na adres e-mail użytkownika <strong>{{ username }}</strong> została wysłane instrukcja zmiany hasła",
     "password_lost_error_title": "Błąd zmiany hasła",
-    "password_lost_error_message": "Nie można wysłać instrukcji zmiany hasła, proszę skontaktować się z administratorem, aby zmienić hasło ręcznie"
+    "password_lost_error_message": "Nie można wysłać instrukcji zmiany hasła, proszę skontaktować się z administratorem, aby zmienić hasło ręcznie",
+    "guest_login_disabled_title": "Logowanie gościa jest niedostępne",
+    "guest_login_disabled_message": "Logowanie gościa nie zostało włączone przez administratora."
   },
   "passwordlost": {
     "title": "Zapomniane hasło",
