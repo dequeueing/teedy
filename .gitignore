@@ -16,6 +16,7 @@ teedy-importer-macos
 teedy-importer-win.exe
 docs/*
 target/
+data/
 !docs/.gitkeep
 
 #macos
