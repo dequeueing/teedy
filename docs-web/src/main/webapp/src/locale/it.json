@@ -14,7 +14,9 @@
     "password_lost_sent_title": "Email per reimpostare della password inviata",
     "password_lost_sent_message": "Email inviata all'indirizzo <strong>{{ username }}</strong> per reimpostare la password",
     "password_lost_error_title": "Errore nel reset della password",
-    "password_lost_error_message": "Impossibile inviare mail per reimpostare la password, per favore contatta l'amministratore per un reset manuale."
+    "password_lost_error_message": "Impossibile inviare mail per reimpostare la password, per favore contatta l'amministratore per un reset manuale.",
+    "guest_login_disabled_title": "Accesso ospite non disponibile",
+    "guest_login_disabled_message": "L'accesso ospite non è stato abilitato dall'amministratore."
   },
   "passwordlost": {
     "title": "Password dimenticata",

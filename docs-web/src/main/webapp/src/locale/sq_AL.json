@@ -14,7 +14,9 @@
     "password_lost_sent_title": "Email për rivendosjen e fjalëkalimit u dërgua",
     "password_lost_sent_message": "Një email është dërguar në <strong>{{ username }}</strong> për të rivendosur fjalëkalimin tuaj",
     "password_lost_error_title": "Gabim i rivendosjes së fjalëkalimit",
-    "password_lost_error_message": "Nuk mund të dërgohet një email për rivendosjen e fjalëkalimit, ju lutemi kontaktoni administratorin tuaj për një rivendosje manuale"
+    "password_lost_error_message": "Nuk mund të dërgohet një email për rivendosjen e fjalëkalimit, ju lutemi kontaktoni administratorin tuaj për një rivendosje manuale",
+    "guest_login_disabled_title": "Hyrja si mysafir nuk është e disponueshme",
+    "guest_login_disabled_message": "Hyrja si mysafir nuk është aktivizuar nga administratori."
   },
   "passwordlost": {
     "title": "Fjalëkalimi ka humbur",

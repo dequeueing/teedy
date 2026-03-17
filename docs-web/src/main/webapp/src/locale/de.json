@@ -14,7 +14,9 @@
     "password_lost_sent_title": "Passwort zurücksetzen Email gesendet",
     "password_lost_sent_message": "Eine E-Mail wurde an <strong>{{ username }}</strong> gesendet, um dessen Passwort zurückzusetzen.",
     "password_lost_error_title": "Fehler beim Zurücksetzen des Passworts",
-    "password_lost_error_message": "Wenn Sie keine E-Mail zum Zurücksetzen des Passworts senden können, wenden Sie sich bitte an Ihren Administrator, um einen manuellen Reset durchzuführen."
+    "password_lost_error_message": "Wenn Sie keine E-Mail zum Zurücksetzen des Passworts senden können, wenden Sie sich bitte an Ihren Administrator, um einen manuellen Reset durchzuführen.",
+    "guest_login_disabled_title": "Gastanmeldung nicht verfügbar",
+    "guest_login_disabled_message": "Die Gastanmeldung wurde vom Administrator nicht aktiviert."
   },
   "passwordlost": {
     "title": "Passwort vergessen",
@@ -36,7 +38,7 @@
     "logged_as": "Eingeloggt als {{ username }}",
     "nav_settings": "Einstellungen",
     "logout": "Logout",
-    "global_quota_warning": "<strong>Warnung!</strong> Der verfügbare Speicherplatz beträgt {{ total | number: 0 }}\u00A0MB, davon sind {{ current | number: 0 }}\u00A0MB ({{ percent | number: 1 }}\u00A0%) bereits verwendet"
+    "global_quota_warning": "<strong>Warnung!</strong> Der verfügbare Speicherplatz beträgt {{ total | number: 0 }} MB, davon sind {{ current | number: 0 }} MB ({{ percent | number: 1 }} %) bereits verwendet"
   },
   "document": {
     "navigation_up": "Eine Ebene höher",
@@ -84,7 +86,7 @@
     "page_size_20": "20 pro Seite",
     "page_size_30": "30 pro Seite",
     "upgrade_quota": "Fragen Sie Ihren Administrator, um Ihren Speicherplatz zu erweitern.",
-    "quota": "{{ current | number: 0 }}\u00A0MB ({{ percent | number: 1 }}\u00A0%) verwendet von {{ total | number: 0 }}\u00A0MB",
+    "quota": "{{ current | number: 0 }} MB ({{ percent | number: 1 }} %) verwendet von {{ total | number: 0 }} MB",
     "count": "{{ count }} {{ count > 1 ? 'Dokumente' : 'Dokument' }} gefunden",
     "last_updated": "Zuletzt bearbeitet {{ date | timeAgo: dateFormat }}",
     "view": {
@@ -113,8 +115,8 @@
         "content": "Inhalt",
         "delete_file_title": "Datei löschen",
         "delete_file_message": "Wollen Sie diese Datei wirklich löschen?",
-        "upload_pending": "Ausstehend\u2026",
-        "upload_progress": "Hochladen\u2026",
+        "upload_pending": "Ausstehend…",
+        "upload_progress": "Hochladen…",
         "upload_error": "Fehler beim Hochladen",
         "upload_error_quota": "Maximaler Speicherplatz erreicht",
         "drop_zone": "Legen Sie Dateien hier ab, um sie hochzuladen",
@@ -165,11 +167,11 @@
       "publisher_placeholder": "Name der Person, Organisation oder Abteilung, von der aus das Dokument veröffentlicht wurde.",
       "format_placeholder": "MIME-Typ oder physisches Format des Dokuments",
       "source_placeholder": "Ressource, aus der das Dokument stammt",
-      "uploading_files": "Dateien hochladen\u2026"
+      "uploading_files": "Dateien hochladen…"
     },
     "default": {
-      "upload_pending": "Ausstehend\u2026",
-      "upload_progress": "Lädt hoch\u2026",
+      "upload_pending": "Ausstehend…",
+      "upload_progress": "Lädt hoch…",
       "upload_error": "Fehler beim Hochladen",
       "upload_error_quota": "Maximaler Speicherplatz erreicht",
       "quick_upload": "Schnelles Hochladen",
@@ -225,7 +227,7 @@
       "message_2": "Ein Dokument kann mit mehreren Tags versehen werden und ein Tag kann auf mehrere Dokumente angewendet werden.",
       "message_3": "Mit der <span class=\"glyphicon glyphicon-pencil\"></span>-Schaltfläche können Sie die Berechtigungen für ein Tag bearbeiten.",
       "message_4": "Wenn ein Tag von einem anderen Benutzer oder einer anderen Gruppe gelesen werden kann, können die zugehörigen Dokumente auch von diesen Personen gelesen werden.",
-      "message_5": "Kennzeichnen Sie z.\u00A0B. Ihre Firmendokumente mit einem Tag <span class=\"label label-info\">MyCompany</span> und fügen Sie die Berechtigung <strong>Kann lesen</strong> zu einer Gruppe <span class=\"btn btn-default\">Mitarbeiter</span> hinzu"
+      "message_5": "Kennzeichnen Sie z. B. Ihre Firmendokumente mit einem Tag <span class=\"label label-info\">MyCompany</span> und fügen Sie die Berechtigung <strong>Kann lesen</strong> zu einer Gruppe <span class=\"btn btn-default\">Mitarbeiter</span> hinzu"
     },
     "edit": {
       "delete_tag_title": "Tag löschen",
@@ -250,7 +252,7 @@
     "profile": {
       "groups": "Gruppen",
       "quota_used": "Benutzter Speicherplatz",
-      "percent_used": "{{ percent | number: 0 }}\u00A0% genutzt",
+      "percent_used": "{{ percent | number: 0 }} % genutzt",
       "related_links": "Weiterführende Links",
       "document_created": "Dokumente erstellt von {{ username }}",
       "edit_user": "Benutzer {{ username }} bearbeiten"
@@ -636,7 +638,7 @@
   "delete": "Löschen",
   "rename": "Umbenennen",
   "download": "Herunterladen",
-  "loading": "Lädt\u2026",
+  "loading": "Lädt…",
   "send": "Absenden",
   "enabled": "Aktiviert",
   "disabled": "Deaktiviert"

@@ -14,7 +14,9 @@
     "password_lost_sent_title": "Сброс пароля",
     "password_lost_sent_message": "Электронная почта была отправлена ​​на адрес <strong>{{ username }}</strong>, чтобы сбросить пароль.",
     "password_lost_error_title": "Ошибка сброса пароля",
-    "password_lost_error_message": "Не удалось отправить письмо сброса пароля, обратитесь к администратору за ручным сбросом"
+    "password_lost_error_message": "Не удалось отправить письмо сброса пароля, обратитесь к администратору за ручным сбросом",
+    "guest_login_disabled_title": "Вход для гостя недоступен",
+    "guest_login_disabled_message": "Вход для гостя не был включен администратором."
   },
   "passwordlost": {
     "title": "Пароль потерян",

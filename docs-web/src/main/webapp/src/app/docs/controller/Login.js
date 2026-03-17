@@ -12,13 +12,32 @@ angular.module('docs').controller('Login', function(Restangular, $scope, $rootSc
   });
 
   // Login as guest
-  $scope.loginAsGuest = function() {
-    $scope.user = {
-      username: 'guest',
-      password: ''
+    $scope.loginAsGuest = function() {
+      User.login({ username: 'guest', password: '', remember: false }).then(function() {
+        User.userInfo(true).then(function(data) {
+          $rootScope.userInfo = data;
+        });
+        if ($stateParams.redirectState !== undefined && $stateParams.redirectParams !== undefined) {
+          $state.go($stateParams.redirectState, JSON.parse($stateParams.redirectParams))
+            .catch(function() {
+              $state.go('document.default');
+            });
+        } else {
+          $state.go('document.default');
+        }
+      }, function(data) {
+        var title, msg;
+        var btns = [{ result: 'ok', label: $translate.instant('ok'), cssClass: 'btn-primary' }];
+        if (data.status === 403) {
+          title = $translate.instant('login.guest_login_disabled_title');
+          msg = $translate.instant('login.guest_login_disabled_message');
+        } else {
+          title = $translate.instant('login.login_failed_title');
+          msg = $translate.instant('login.login_failed_message');
+        }
+        $dialog.messageBox(title, msg, btns);
+      });
     };
-    $scope.login();
-  };
   
   // Login
   $scope.login = function() {

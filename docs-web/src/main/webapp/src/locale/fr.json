@@ -14,7 +14,9 @@
     "password_lost_sent_title": "Email de réinitialisation de mot de passe envoyé",
     "password_lost_sent_message": "Un email a été envoyé à <strong>{{ username }}</strong> pour réinitialiser votre mot de passe",
     "password_lost_error_title": "Erreur lors de la réinitialisation du mot de passe",
-    "password_lost_error_message": "Impossible d'envoyer un email de changement de mot de passe, veuillez contacter votre administrateur pour une réinitialisation manuelle"
+    "password_lost_error_message": "Impossible d'envoyer un email de changement de mot de passe, veuillez contacter votre administrateur pour une réinitialisation manuelle",
+    "guest_login_disabled_title": "La connexion invité n'est pas disponible",
+    "guest_login_disabled_message": "La connexion invité n'a pas été activée par l'administrateur."
   },
   "passwordlost": {
     "title": "Mot de passe perdu",
